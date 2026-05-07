@@ -1,0 +1,187 @@
+*{
+    margin:0;
+    padding:0;
+}
+
+html, body{
+    height: 100%;
+    margin: 0;
+}
+
+.cima_escola {
+    background: linear-gradient(to bottom, #e6e6e6, #cfcfcf);
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    border-bottom: 2px solid #bbb;
+    flex-wrap: wrap;
+    width: 100%;
+}
+.black_top {
+    background: #3b4f7a;
+    color: white;
+    height: 35px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    font-size: 13px;
+    width: 100%;
+}
+.cima_secretaria {
+    font-weight: 600;
+}
+.data {
+    font-size: 12px;
+}
+.logo_blacksamurai {
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo_blacksamurai img {
+    height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+.info_anonymous {
+    margin-left: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.hacker_sigeduc {
+    font-size: 34px;
+    font-weight: bold;
+    color: #2f4b7c;
+}
+.hacker_sigeduc span {
+    color: green;
+}
+.descricao {
+    font-size: 12px;
+    color: #333;
+    letter-spacing: 2px;
+}
+@media (max-width: 600px) {
+    .cima_escola {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .black_top {
+        padding: 0 10px; 
+    }
+
+    .logo_blacksamurai {
+        margin-top: 10px;
+    }
+
+    .info_anonymous {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+
+    .hacker_sigeduc {
+        font-size: 26px;
+    }
+}
+.acesso_system{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #e6dcc7;
+    padding: 10px 15px;
+    border-radius: 15px;
+    border: 2px solid #cbbf9e;
+    margin-left: auto;
+    cursor: pointer;
+}
+
+.acesso_system img{
+    height: 28px;
+}
+
+.acesso_system span{
+    color: #c0392b;
+    font-weight: bold;
+    font-size: 13px;
+}
+
+.black_em_bottom {
+    background: #2f4b7c;
+    color: white;
+    text-align: center;
+    padding: 6px;
+    font-size: 12px;
+    border-top: 4px solid orange;
+}
+
+.amigo{
+    background-color: #e9e4c9; 
+    border: 1px solid #d4cfae;
+    padding: 15px;
+    width: 80%;
+    margin: 20px auto;
+    font-size:13px;
+}
+
+.form-recuperacao {
+  width: 500px;
+  margin: 40px auto;
+  background: #f2f2f2;
+  border: 1px solid #b5b5b5;
+  padding: 10px;
+}
+
+.titulo {
+  background: #3f4f7f;
+  color: #fff;
+  text-align: center;
+  font-weight: bold;
+  padding: 6px;
+  margin-bottom: 10px;
+}
+
+.linha {
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.linha label {
+  width: 180px;
+  font-size: 13px;
+}
+
+.linha input {
+  border: 1px solid #999;
+  padding: 3px;
+}
+
+.input-longo {
+  width: 250px;
+}
+
+.acoes {
+  text-align: center;
+  margin-top: 10px;
+}
+
+.acoes button {
+  padding: 4px 12px;
+  border: 1px solid #888;
+  background: #ddd;
+  cursor: pointer;
+}
+
+.rodape {
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.estrela {
+   color:darkcyan;
+    font-size:18px;
+}
